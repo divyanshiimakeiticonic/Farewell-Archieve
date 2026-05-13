@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gallery</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#111;
+
+    font-family:'Cormorant Garamond', serif;
+}
+
+/* SAME MOBILE FRAME STYLE AS INDEX */
+
+.phone-frame{
+
+    position:relative;
+
+    width:390px;
+
+    height:844px;
+
+    overflow-y:auto;
+
+    background-image:url('paperbg.png');
+    background-size:cover;
+    background-position:center;
+
+    border-radius:32px;
+
+    padding:28px 16px 40px;
+
+    box-shadow:0 10px 40px rgba(0,0,0,0.35);
+}
+
+/* heading */
+
+.memory-text{
+
+    font-family:'Marck Script', cursive;
+
+    font-size:42px;
+
+    color:#5a4030;
+
+    text-align:center;
+
+    margin-bottom:26px;
+
+    line-height:1.1;
+}
+
+/* collage */
+
+.collage{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:18px;
+}
+
+/* photos */
+
+.photo{
+
+    background:white;
+
+    padding:8px;
+
+    border-radius:6px;
+
+    position:relative;
+
+    box-shadow:0 8px 22px rgba(0,0,0,0.08);
+}
+
+.photo:nth-child(1){
+    transform:rotate(-1deg);
+}
+
+.photo:nth-child(2){
+    transform:rotate(1deg);
+}
+
+.photo:nth-child(3){
+    transform:rotate(-0.7deg);
+}
+
+/* tape */
+
+.photo::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:70px;
+    height:18px;
+
+    background:rgba(216,194,160,0.65);
+
+    top:-8px;
+    left:50%;
+
+    transform:translateX(-50%) rotate(-2deg);
+}
+
+/* image */
+
+.photo img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:3px;
+}
+
+/* button */
+
+.btn{
+
+    display:block;
+
+    width:fit-content;
+
+    margin:28px auto 0;
+
+    padding:11px 22px;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+    color:#6b4d3c;
+
+    background:rgba(255,255,255,0.6);
+
+    border:1px solid rgba(92,67,50,0.14);
+
+    letter-spacing:2px;
+
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="phone-frame">
+
+    <p class="memory-text">
+        last time as fellows
+    </p>
+
+    <div class="collage">
+
+        <div class="photo">
+            <img src="photo1.jpg">
+        </div>
+
+        <div class="photo">
+            <img src="photo2.jpg">
+        </div>
+
+        <div class="photo">
+            <img src="photo3.jpg">
+        </div>
+
+    </div>
+
+    <a href="moments.html" class="btn">
+        continue →
+    </a>
+
+</div>
+
+</body>
+</html>
